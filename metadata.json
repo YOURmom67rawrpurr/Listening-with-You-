@@ -1,0 +1,7 @@
+{
+  "name": "Listening with you",
+  "description": "Visualize real-time global listeners sharing your musical frequency. Connect through the songs that unite us across borders.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
